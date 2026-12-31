@@ -1,0 +1,4 @@
+{"name":"hillclimb","version":"2.0.0","description":"Hill Climb","author":"me","main":"main.js",
+"scripts":{"bundle":"esbuild src.js --bundle --minify --outfile=game.js","start":"npm run bundle && electron .","dist":"npm run bundle && electron-builder --win portable --x64"},
+"devDependencies":{"three":"0.160.0","@dimforge/rapier3d-compat":"0.13.1","esbuild":"0.24.0","electron":"33.4.11","electron-builder":"25.1.8"},
+"build":{"appId":"com.example.hillclimb","productName":"HillClimb","files":["index.html","game.js","main.js"],"win":{"signAndEditExecutable":false}}}
