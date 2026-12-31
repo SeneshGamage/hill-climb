@@ -1,0 +1,13 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.example.hillclimb
+productName: HillClimb
+files:
+  - filter:
+      - index.html
+      - game.js
+      - main.js
+win:
+  signAndEditExecutable: false
+electronVersion: 33.4.11
